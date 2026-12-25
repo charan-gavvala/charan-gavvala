@@ -6,7 +6,7 @@
 
 ## About Me
 
-- B.Tech Computer Science and Engineering graduate (AI & ML), Anurag Group of Institutions, Hyderabad
+- B.Tech Computer Science and Engineering graduate (AI & ML), Anurag University, Hyderabad
 - Completed a **Full-Stack Engineer internship** at Nexvia Technologies (Oct–Nov 2026)
 - Former **Flutter Developer Intern** at Abilio IT Solutions, working on three production apps
 - Building scalable web and mobile applications with Flutter, React, and Node.js
